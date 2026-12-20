@@ -6,3 +6,6 @@ models/
 data/
 *.onnx
 !artifacts/**/*.onnx
+
+CLAUDE.md
+.claude/
